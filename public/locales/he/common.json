@@ -1,0 +1,73 @@
+{
+  "appName": "אלופי השחמט",
+  "welcome": "ברוכים הבאים לאלופי השחמט!",
+  "teacher": {
+    "dashboard": "לוח בקרה למורה",
+    "createClass": "יצירת כיתה",
+    "manageClasses": "ניהול כיתות",
+    "createTest": "יצירת מבחן",
+    "viewResults": "צפייה בתוצאות",
+    "questionBank": "בנק שאלות",
+    "generateQuestions": "יצירת שאלות"
+  },
+  "student": {
+    "welcome": "שלום אלוף שחמט!",
+    "startTest": "התחלת מבחן",
+    "selectClass": "בחר את הכיתה שלך",
+    "enterName": "הכנס את שמך",
+    "ready": "מוכן להראות מה אתה יודע?",
+    "goodLuck": "בהצלחה! תהנה!"
+  },
+  "assessment": {
+    "question": "שאלה",
+    "of": "מתוך",
+    "next": "הבא",
+    "previous": "הקודם",
+    "submit": "שליחת מבחן",
+    "yourAnswer": "התשובה שלך",
+    "selectAnswer": "בחר תשובה",
+    "moveThePiece": "הזז את הכלי כדי לענות",
+    "makeYourMove": "בצע את המהלך שלך על הלוח!"
+  },
+  "questions": {
+    "difficulty": {
+      "easy": "קל",
+      "medium": "בינוני",
+      "hard": "קשה"
+    },
+    "type": {
+      "multipleChoice": "בחירה מרובה",
+      "chessMove": "מהלך שחמט"
+    }
+  },
+  "results": {
+    "title": "תוצאות מבחן",
+    "score": "ציון",
+    "automaticScore": "ציון אוטומטי",
+    "teacherScore": "ציון מורה",
+    "finalScore": "ציון סופי",
+    "excellent": "עבודה מצוינת!",
+    "great": "כל הכבוד!",
+    "good": "מאמץ טוב!",
+    "keepPracticing": "המשך להתאמן!"
+  },
+  "analytics": {
+    "title": "ניתוח כיתה",
+    "overview": "סקירה כללית",
+    "distribution": "התפלגות ציונים",
+    "questionPerformance": "ביצועים לפי שאלה",
+    "averageScore": "ציון ממוצע",
+    "studentsCompleted": "תלמידים שסיימו"
+  },
+  "common": {
+    "save": "שמור",
+    "cancel": "ביטול",
+    "delete": "מחק",
+    "edit": "ערוך",
+    "add": "הוסף",
+    "back": "חזור",
+    "loading": "טוען...",
+    "error": "שגיאה",
+    "success": "הצלחה"
+  }
+}

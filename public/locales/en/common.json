@@ -1,0 +1,73 @@
+{
+  "appName": "Chess Champs",
+  "welcome": "Welcome to Chess Champs!",
+  "teacher": {
+    "dashboard": "Teacher Dashboard",
+    "createClass": "Create Classroom",
+    "manageClasses": "Manage Classrooms",
+    "createTest": "Create Assessment",
+    "viewResults": "View Results",
+    "questionBank": "Question Bank",
+    "generateQuestions": "Generate Questions"
+  },
+  "student": {
+    "welcome": "Hello Chess Champion!",
+    "startTest": "Start Assessment",
+    "selectClass": "Select Your Class",
+    "enterName": "Enter Your Name",
+    "ready": "Ready to show what you know?",
+    "goodLuck": "Good luck! Have fun!"
+  },
+  "assessment": {
+    "question": "Question",
+    "of": "of",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit Assessment",
+    "yourAnswer": "Your Answer",
+    "selectAnswer": "Select an answer",
+    "moveThePiece": "Move the piece to answer",
+    "makeYourMove": "Make your move on the board!"
+  },
+  "questions": {
+    "difficulty": {
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard"
+    },
+    "type": {
+      "multipleChoice": "Multiple Choice",
+      "chessMove": "Chess Move"
+    }
+  },
+  "results": {
+    "title": "Assessment Results",
+    "score": "Score",
+    "automaticScore": "Automatic Score",
+    "teacherScore": "Teacher Score",
+    "finalScore": "Final Score",
+    "excellent": "Excellent work!",
+    "great": "Great job!",
+    "good": "Good effort!",
+    "keepPracticing": "Keep practicing!"
+  },
+  "analytics": {
+    "title": "Class Analytics",
+    "overview": "Overview",
+    "distribution": "Score Distribution",
+    "questionPerformance": "Question Performance",
+    "averageScore": "Average Score",
+    "studentsCompleted": "Students Completed"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "back": "Back",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  }
+}
